@@ -58,38 +58,45 @@ export default function Contact() {
 
           <VStack align="stretch" gap="1rem">
             <Button
-              as="a"
-              href="mailto:your-email@example.com"
+              asChild
               size="lg"
               colorPalette="blue"
               justifyContent="flex-start"
               px="1.5rem"
             >
-              Email Me
+              <a href="mailto:your-email@example.com">Email Me</a>
             </Button>
 
             <Button
-              as="a"
-              href="https://www.linkedin.com/in/gaurav-dhuri/"
-              target="_blank"
+              asChild
               size="lg"
               variant="outline"
               justifyContent="flex-start"
               px="1.5rem"
             >
-              LinkedIn
+              <a
+                href="https://www.linkedin.com/in/gaurav-dhuri/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
             </Button>
 
             <Button
-              as="a"
-              href="https://github.com/GauravDhuri"
-              target="_blank"
+              asChild
               size="lg"
               variant="outline"
               justifyContent="flex-start"
               px="1.5rem"
             >
-              GitHub
+              <a
+                href="https://github.com/GauravDhuri"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
             </Button>
           </VStack>
         </SimpleGrid>

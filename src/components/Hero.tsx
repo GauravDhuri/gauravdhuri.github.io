@@ -98,20 +98,12 @@ export default function Hero() {
 
           {/* CTA */}
           <HStack gap="1rem" pt="0.5rem" flexWrap="wrap">
-            <Button
-              as="a"
-              href="#projects"
-              size="lg"
-              colorPalette="blue"
-              px="1.75rem"
-            >
-              View Projects
+            <Button asChild size="lg" colorPalette="blue" px="1.75rem">
+              <a href="#projects">View Projects</a>
             </Button>
 
             <Button
-              as="a"
-              href="/resume.pdf"
-              target="_blank"
+              asChild
               size="lg"
               variant="outline"
               borderColor="whiteAlpha.400"
@@ -122,7 +114,9 @@ export default function Hero() {
                 borderColor: "whiteAlpha.700",
               }}
             >
-              Resume
+              <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                Resume
+              </a>
             </Button>
           </HStack>
 

@@ -133,26 +133,30 @@ export default function Projects() {
               <HStack gap="0.75rem" mt="2rem">
                 {project.github && (
                   <Button
-                    as="a"
-                    href={project.github}
-                    target="_blank"
+                    asChild
                     size="sm"
                     variant="outline"
                     borderColor="whiteAlpha.300"
                   >
-                    GitHub
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      GitHub
+                    </a>
                   </Button>
                 )}
 
                 {project.live && (
-                  <Button
-                    as="a"
-                    href={project.live}
-                    target="_blank"
-                    size="sm"
-                    colorPalette="blue"
-                  >
-                    Live Demo
+                  <Button asChild size="sm" colorPalette="blue">
+                    <a
+                      href={project.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Live Demo
+                    </a>
                   </Button>
                 )}
               </HStack>

@@ -63,9 +63,7 @@ export default function Navbar() {
           </HStack>
 
           <Button
-            as="a"
-            href="/resume.pdf"
-            target="_blank"
+            asChild
             size="sm"
             variant="outline"
             borderColor="whiteAlpha.400"
@@ -75,7 +73,9 @@ export default function Navbar() {
               borderColor: "whiteAlpha.800",
             }}
           >
-            Resume
+            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+              Resume
+            </a>
           </Button>
         </Flex>
       </Container>
